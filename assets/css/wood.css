@@ -157,7 +157,7 @@ html.wood .wanted-title {
   letter-spacing: .06em; text-transform: uppercase; color: #3a2414;
   padding-bottom: 8px; border-bottom: 3px double rgba(58, 36, 20, .7);
 }
-/* Square mugshot frame; the round-canvas photo is zoomed so the dark canvas fills it. */
+/* Square mugshot frame for the profile photo. */
 .avatar-frame { display: contents; }
 html.wood .avatar-frame {
   display: block; width: 136px; height: 136px; margin: 4px auto 12px; overflow: hidden;
@@ -165,7 +165,7 @@ html.wood .avatar-frame {
 }
 html.wood .avatar {
   width: 100%; height: 100%; margin: 0; display: block; border: 0; border-radius: 0; box-shadow: none;
-  object-fit: cover; transform: scale(1.42); transform-origin: 50% 56%;
+  object-fit: cover;
   filter: sepia(.25) contrast(1.05);
 }
 html.wood .profile h1 { font-family: 'Rye', var(--title); font-weight: 400; font-size: 1.3rem; color: #3a2414; margin-bottom: 4px; }
