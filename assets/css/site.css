@@ -825,3 +825,14 @@ a.org-logo:hover { transform: translateY(-2px); box-shadow: 0 10px 22px -14px rg
 .vc-text small { color: var(--muted); font-size: .86rem; line-height: 1.45; }
 .vc-go { flex-shrink: 0; font-size: .88rem; font-weight: 600; color: var(--blue); white-space: nowrap; }
 @media (max-width: 600px) { .voice-cta { flex-wrap: wrap; } .vc-go { width: 100%; padding-left: 58px; } }
+
+/* Research page: every card the same size, every figure in the same frame
+   (ThoughtTrace's shape); wider or taller figures are scaled down to fit, not cropped. */
+.pub-cards .rthumb img, html.wood .pub-cards .rthumb img { aspect-ratio: 1400 / 562; object-fit: contain; background: #fff; }
+@media (min-width: 641px) {
+  .list.eq.pub-cards { grid-auto-rows: 1fr; }
+  .list.eq.pub-cards > li, .list.eq.pub-cards > li > .rcard { height: 100%; }
+  .pub-cards .rcard.with-thumb { grid-template-rows: auto 1fr; }
+  .pub-cards .rbody { display: flex; flex-direction: column; }
+  .pub-cards .rbody .publine { margin-top: auto; }
+}
