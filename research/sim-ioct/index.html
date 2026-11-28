@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sim-iOCT · Haopeng (Jack) Xie</title>
+  <meta name="description" content="Haopeng (Jack) Xie, CS student at Johns Hopkins University researching agentic reasoning, multi-agent LLMs, and speech.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234a9fe0'/><text x='50' y='66' font-size='46' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' fill='white'>JX</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=4cadaa97a8f1">
+</head>
+<body>
+  <nav class="topnav">
+    <div class="inner">
+      <a class="brand" href="../../">Haopeng (Jack) Xie</a>
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../../research/" class="active">Research &amp; Publications</a></li>
+        <li><a href="../../experience/">Experience</a></li>
+        <li><a href="../../projects/">Fun Projects</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="pp">
+    <a class="crumb" href="../">← All research</a>
+
+    <header class="pp-hero">
+      <h1 class="pp-title">Sim-iOCT<br><span>Towards Improved Localization of Micro Continuum Surgical Robots via Synthetic Data</span></h1>
+      <p class="pp-authors">
+        Shengying Zhao<sup>*</sup>,
+        Haochen Wei<sup>*</sup>,
+        Chuntung Zhuang<sup>*</sup>,
+        <b>Haopeng Xie</b>,
+        Wenchao Feng,
+        Teng Long,
+        Yub Heo,
+        Jinqiao Li,
+        Siying Zhu,
+        Peter Kazanzides,
+        Ioan Iulian Iordachita,
+        Adnan Munawar
+      </p>
+      <p class="pp-affil">Johns Hopkins University · <sup>*</sup>Equal contribution</p>
+      <div class="pp-venue"><span class="chip">Under review at ICRA</span></div>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p class="lead">
+        Robot-assisted retinal surgery needs to know exactly where the instrument tip is.
+        For tendon-driven micro continuum robots, hysteresis means the motor readings alone can't say,
+        and while intraoperative OCT (iOCT) can see the tip in 3D, few real scans come with reliable tip labels.
+      </p>
+      <p>
+        Sim-iOCT pairs a model of the robot's bending with an iOCT simulator that generates labeled scans,
+        and uses them alongside a small set of real ones to train a two-stage tracker:
+        it finds the tip on a top-down en-face map, then estimates its depth from a small volume around it.
+      </p>
+      <figure class="figure">
+        <img src="assets/images/overview.jpg" alt="Pipeline on real iOCT data: raw B-scans and en-face map, artifact removal and denoising, and ground-truth versus predicted tip locations in three views" loading="lazy">
+        <figcaption>Processing real iOCT data: raw B-scans and en-face map (a–c), the cleaned B-scan and en-face map with tip labels (d–e), and ground-truth versus predicted tip locations (f).</figcaption>
+      </figure>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Haopeng (Jack) Xie</span>
+    <span>Last updated November 2026</span>
+  </footer>
+
+  <script src="../../assets/js/site.js?v=4989c2d1e2af"></script>
+</body>
+</html>
